@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blossom Publishing"
+  short_description: "Use blossom-cli to publish and manage Blossom blobs"
+  default_prompt: "Use $blossom-publishing to upload files to Blossom, generate a signer if needed, and manage blobs with blossom-cli."
