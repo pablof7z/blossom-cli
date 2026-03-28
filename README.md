@@ -98,4 +98,4 @@ npx blossom-cli optimize-url https://blossom.primal.net/<sha256> --width 768 --f
 
 ## Skill
 
-This repo also contains a Codex skill for Blossom publishing workflows in [`blossom-publishing/SKILL.md`](./blossom-publishing/SKILL.md).
+This repo also contains a Codex skill for Blossom publishing workflows in [`skill/SKILL.md`](./skill/SKILL.md).
