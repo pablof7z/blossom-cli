@@ -1,7 +1,0 @@
-{
-  "ok": true,
-  "nsec": "nsec1rza8e8353mvwas7q4wjx6h3d2k6cwzmrqtx342sngzevyx5nyz7qevecsk",
-  "npub": "npub17qgwyn0n54djqj09hkqg2l8gemsupdw6xsffa5qveyeu7g7rn24q4wgjxr",
-  "pubkey": "f010e24df3a55b2049e5bd80857ce8cee1c0b5da34129ed00cc933cf23c39aaa",
-  "note": "Store this nsec if you want to list or delete blobs uploaded with it later."
-}
